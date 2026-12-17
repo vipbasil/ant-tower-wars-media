@@ -8,3 +8,4 @@ December 2026 build: 71 s gameplay reel (founding, rival queens, live prey, mars
 
 - [gameplay.mp4](update-2026-12-17/gameplay.mp4)
 - [teaser.mp4](update-2026-12-17/teaser.mp4)
+- itch page images: lead gif, hunt and beetle gifs, stills, cover, banner
